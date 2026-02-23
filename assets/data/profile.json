@@ -1,0 +1,22 @@
+{
+  "brand": {
+    "name": "大有可为",
+    "tagline": "墨尔本华人金融经纪",
+    "headline": "以数据驱动的方式，帮华人家庭稳健完成置业与融资",
+    "description": "大有可为是墨尔本本地的金融科技型贷款经纪公司，聚焦华人客户购房、再融资与资产配置。核心负责人 Davy Zhang 亲自把关每一笔交易，让你的资金流动更透明、更聪明。",
+    "heroBadges": ["澳洲持牌经纪", "中文服务团队", "贷款+投资一体规划"],
+    "brandBadges": ["贷款结构优化", "多银行比价", "投资组合配置"]
+  },
+  "leader": {
+    "name": "Davy Zhang",
+    "title": "墨尔本资深贷款与资产经纪，专注华人客户的贷款结构设计、资产配置与风险控制。",
+    "photo": "assets/img/davy-zhang.png"
+  },
+  "contact": {
+    "phoneDisplay": "+61 0420 274 072",
+    "phoneLink": "+61420274072",
+    "email": "davyzhang@finbridgeloan.com.au",
+    "wechat": "davy7z",
+    "address": "Shop 8/10-40 Burwood Hwy, Burwood East VIC 3151"
+  }
+}
